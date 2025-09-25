@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Pokémon: Starter Kanto</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mengenal Starter Generasi Pertama</h1>
+      <nav>
+        <ul>
+          <li><a href="#bulbasaur">Bulbasaur</a></li>
+          <li><a href="#charmander">Charmander</a></li>
+          <li><a href="#squirtle">Squirtle</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div id="content">
+        <div class="content-wrapper">
+          <article id="bulbasaur">
+            <img
+              src="images/bulbasaur.png"
+              alt="Gambar Bulbasaur"
+              class="pokemon-image"
+            />
+            <div class="pokemon-content">
+              <h2>Bulbasaur (#001)</h2>
+              <p>
+                Bulbasaur adalah Pokémon tipe Ganda Rumput/Racun. Sejak lahir,
+                ia memiliki benih tanaman di punggungnya yang tumbuh seiring
+                berjalannya waktu. Benih ini membantunya menyerap sinar matahari
+                untuk energi.
+              </p>
+              <button class="evolution-btn" data-target="bulbasaur-evolutions">
+                Lihat Evolusi
+              </button>
+              <div id="bulbasaur-evolutions" class="evolutions-container">
+                <div class="evolution-stage">
+                  <img src="images/ivysaur.png" alt="Gambar Ivysaur" />
+                  <p>Ivysaur</p>
+                </div>
+                <div class="evolution-stage">
+                  <img src="images/venusaur.png" alt="Gambar Venusaur" />
+                  <p>Venusaur</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article id="charmander">
+            <img
+              src="images/charmander.png"
+              alt="Gambar Charmander"
+              class="pokemon-image"
+            />
+            <div class="pokemon-content">
+              <h2>Charmander (#004)</h2>
+              <p>
+                Charmander adalah Pokémon tipe Api. Nyala api di ujung ekornya
+                menunjukkan kekuatan hidupnya. Jika ia sehat, apinya akan
+                berkobar terang. Charmander memiliki sifat yang bersemangat dan
+                setia.
+              </p>
+              <button class="evolution-btn" data-target="charmander-evolutions">
+                Lihat Evolusi
+              </button>
+              <div id="charmander-evolutions" class="evolutions-container">
+                <div class="evolution-stage">
+                  <img src="images/charmeleon.png" alt="Gambar Charmeleon" />
+                  <p>Charmeleon</p>
+                </div>
+                <div class="evolution-stage">
+                  <img src="images/charizard.png" alt="Gambar Charizard" />
+                  <p>Charizard</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article id="squirtle">
+            <img
+              src="images/squirtle.png"
+              alt="Gambar Squirtle"
+              class="pokemon-image"
+            />
+            <div class="pokemon-content">
+              <h2>Squirtle (#007)</h2>
+              <p>
+                Squirtle adalah Pokémon tipe Air. Tempurung di punggungnya tidak
+                hanya berfungsi untuk perlindungan, tetapi juga mengurangi
+                hambatan di air, memungkinkannya berenang dengan kecepatan
+                tinggi.
+              </p>
+              <button class="evolution-btn" data-target="squirtle-evolutions">
+                Lihat Evolusi
+              </button>
+              <div id="squirtle-evolutions" class="evolutions-container">
+                <div class="evolution-stage">
+                  <img src="images/wartortle.png" alt="Gambar Wartortle" />
+                  <p>Wartortle</p>
+                </div>
+                <div class="evolution-stage">
+                  <img src="images/blastoise.png" alt="Gambar Blastoise" />
+                  <p>Blastoise</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <h3>Tentang Penulis</h3>
+          <img src="images/profil.png" alt="Foto Penulis" class="profile-pic" />
+          <p>
+            Blog ini ditulis oleh <strong>Baihaqi Abdul Hakim</strong>, seorang
+            penggemar Pokémon sejak era Game Boy. Starter favoritku sepanjang
+            masa adalah Squirtle!
+          </p>
+          <hr />
+          <h4>Fakta Menarik</h4>
+          <ul>
+            <li>
+              Bulbasaur adalah satu-satunya starter generasi pertama dengan tipe
+              ganda.
+            </li>
+            <li>Api di ekor Charmander akan padam jika ia mati.</li>
+            <li>
+              Squirtle mampu menyemprotkan air dengan tekanan tinggi dari
+              mulutnya.
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 BaihaqiCode; dibuat dengan cinta.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
